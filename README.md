@@ -17,3 +17,5 @@ This project detects and analyzes microplastics using Mask R-CNN.
 ## ▶️ Run App
 ```bash
 streamlit run app/streamlit_app.py
+
+Note: Model weights are not included due to size. Please train the model using train.py.
