@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model weights
+models/
+
+# Dataset
+data/
+
+# Logs
+*.log
+*.csv
+
+# Streamlit
+.streamlit/
+
+# Env
+venv/
+env/
